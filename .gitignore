@@ -1,0 +1,23 @@
+# Secrets
+.env
+credentials/*
+!credentials/README.md
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Generated
+data/chroma/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Extra safety
+Lim/
+.env.*
